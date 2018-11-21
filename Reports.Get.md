@@ -6,7 +6,7 @@ This retrieves the specified report and all its sections.
 
 Parameter name | Value | Description
 ---------------|-------|------------
-username | string | The name of the user to create a report for
+username | string | The name of the user who created the report
 rid | integer | The ID of the report to retrieve
 
 ## Request Example
