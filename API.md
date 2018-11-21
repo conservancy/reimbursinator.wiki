@@ -16,4 +16,4 @@ Method | HTTP request | Description
 
 Method | HTTP request | Description
 -------|--------------|------------
-[update](section.update) | PUT /**username**/reports/**rid**/sections/**sid** | Updates a section's content
+[update](sections.update) | PUT /**username**/reports/**rid**/sections/**sid** | Updates a section's content
