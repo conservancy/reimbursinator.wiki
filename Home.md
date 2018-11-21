@@ -1,3 +1,3 @@
-Welcome to the reimbursinator wiki!
+This is the home of Reimbursinator documentation resources.
 
-* [API Spec](API)
+* [[API Specification]]
