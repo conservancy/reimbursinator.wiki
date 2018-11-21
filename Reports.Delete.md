@@ -6,7 +6,7 @@ This deletes a report from a user's account.
 
 Parameter name | Value | Description
 ---------------|-------|------------
-username | string | The name of the user to create a report for
+username | string | The name of the user who created the report
 rid | integer | The ID of the report to delete
 
 ## Request Example
