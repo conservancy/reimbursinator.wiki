@@ -1,5 +1,3 @@
-# Sections.update
-
 * Requires authorization
 
 This replaces a section's fields with updated data, and marks the section as "completed".
