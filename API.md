@@ -1,36 +1,13 @@
-```json
-{
-  “questions”: [
-    {
-      “id”: 42,
-      “title”: “Flight Info”,
-      “html_description”: “<p>Enter flight details here.</p>”,
-      “fields”: {
-        “international”: {
-          “label”: “International flight”,
-          “type”: “boolean”
-        },
-        “travel_date”: {
-          “label”: “Travel start date”,
-          “type”: “date”
-        },
-        “fare”: {
-          “label”: “Fare”,
-          “type”: “decimal”
-        },
-        “lowest_fare_screenshot”: {
-          “label”: “Lowest fare screenshot”,
-          “type”: “file”
-        },
-        “plane_ticket_invoice”: {
-          “label”: “Plane ticket invoice PDF”
-        }
-      }
-    },
-    {
-      “id”: 43,
-      “title”: “Hotel info”
-    }
-  ]
-}
-```
+# API Reference
+
+URIs relative to http://reimbursinatorserver/api/v1
+
+## Reports
+
+Method | HTTP request | Description
+-------|--------------|------------
+[create](reports_create) | POST /**username**/reports | Creates a new report
+[delete](reports_delete) | DELETE /**username**/reports/**id** | Deletes an existing report
+[get](reports_get) | /**username**/reports/**id** | Gets the specified report
+[list](reports_list) | /**username**/reports | Lists reports created by the user
+[update](reports_update) | /**username**/reports/**id** | Updates a report's content
