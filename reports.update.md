@@ -6,8 +6,8 @@ This allows a user to submit a completed report for approval.
 
 Parameter name | Value | Description
 ---------------|-------|------------
-username | string | The name of the user to create a report for
-rid | integer | The ID of the report containing the section to update
+username | string | The name of the user who created the report
+rid | integer | The ID of the report to submit for approval
 
 ## Request Example
 
