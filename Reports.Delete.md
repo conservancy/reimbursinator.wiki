@@ -14,3 +14,8 @@ rid | integer | The ID of the report to delete
 ```
 DELETE /myusername/reports/12 HTTP/1.1
 ```
+## Response Example
+
+```
+HTTP/1.1 200 OK
+```
