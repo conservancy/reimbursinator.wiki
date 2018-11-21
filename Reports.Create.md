@@ -11,7 +11,7 @@ username | string | The name of the user to create a report for.
 ## Request Example
 
 ```
-POST /username/reports
+POST /username/reports HTTP/1.1
 Host: www.reimbursinator.com
 Content-Type: application/json
 Content-Length: 256
