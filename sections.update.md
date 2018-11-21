@@ -10,7 +10,7 @@ To do...
 
 ### JSON
 
-See [section field types] for information on the formats used in this json example.
+See [section fields](section fields) for information on the field formats used in this json example.
 
 ```javascript
 {
