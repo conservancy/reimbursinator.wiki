@@ -32,32 +32,45 @@ Content-Type: application/json
   “sections”: [
     {
       “id”: 1,
+      "completed": true,
       “title”: “Flight Info”,
       “html_description”: “<p>Enter flight details here.</p>”,
       “fields”: {
         “international”: {
           “label”: “International flight”,
-          “type”: “boolean”
+          “type”: “boolean”,
+          "value": true
         },
         “travel_date”: {
           “label”: “Travel start date”,
-          “type”: “date”
+          “type”: “date”,
+          "value": "2016-05-22T14:56:28.000Z"
         },
         “fare”: {
           “label”: “Fare”,
-          “type”: “decimal”
+          “type”: “decimal”,
+          "value": "1024.99"
         },
         “lowest_fare_screenshot”: {
           “label”: “Lowest fare screenshot”,
-          “type”: “file”
+          “type”: “file”,
+          "value": "e92h842jiu49f8..."
         },
         “plane_ticket_invoice”: {
-          “label”: “Plane ticket invoice PDF”
+          “label”: “Plane ticket invoice PDF”,
+          "type": "file",
+          "value": ""
         }
       }
+      "rule_violations": [
+        {
+          "error_text": "Plane ticket invoice must be submitted."
+        }
+      ]
     },
     {
       “id”: 2,
+      "completed": false,
       “title”: “Hotel info”,
       “html_description”: “<p>If you used a hotel, please enter the details.</p>”,
       “fields”: {
@@ -65,7 +78,9 @@ Content-Type: application/json
           “label”: “Total cost”,
           "type": "decimal"
         }
-      }
+      },
+      "rule_violations": [
+      ]
     }
   ]
 }
