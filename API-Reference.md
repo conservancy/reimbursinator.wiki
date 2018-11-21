@@ -1,5 +1,3 @@
-# API Reference
-
 URIs relative to http://reimbursinatorserver/api/v1
 
 ## Reports
