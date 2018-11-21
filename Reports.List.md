@@ -6,7 +6,7 @@ This retrieves a list of all reports for the specified user.
 
 Parameter name | Value | Description
 ---------------|-------|------------
-username | string | The name of the user to create a report for
+username | string | The name of the user to retrieve reports for
 
 ## Request Example
 
