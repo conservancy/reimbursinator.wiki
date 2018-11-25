@@ -1,5 +1,8 @@
 URIs relative to http://reimbursinatorserver/api/v1
 
+## User
+Todo: Login
+
 ## Reports
 
 Method | HTTP request | Description
@@ -9,6 +12,7 @@ Method | HTTP request | Description
 [get](reports.get) | GET /**username**/reports/**rid** | Gets the specified report
 [list](reports.list) | GET /**username**/reports | Lists reports created by the user
 [update](reports.update) | PUT /**username**/reports/**rid** | Updates a report's content
+Todo: Submit | |
 
 ## Sections
 
