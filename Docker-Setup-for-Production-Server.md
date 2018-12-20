@@ -12,7 +12,9 @@ Enter the directory containing `Dockerfile`, and build a docker image with a use
 
 ### Starting Container
 
-Start docker container in background, forwarding port 80 to 80.
+Start the container in background, forwarding ports, and mounting the html directory to serve content.
+
+In the case of the frontend:
 
 `docker run -d -p 80:80 reimbursinator-front`
 
