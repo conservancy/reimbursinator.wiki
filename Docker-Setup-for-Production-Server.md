@@ -1,44 +1,28 @@
-A docker file is provided to test and deploy Reimbursinator using a Debian base image, nginx and gunicorn.
+Docker images are provided to test and deploy Reimbursinator front and back end services using nginx and gunicorn.
 
 ## Setup
 
 First install Docker (or Docker Toolkit) and clone the repository.
 
-Enter the root directory, and build docker image with tag 'reimbursinator'.
+### Building image (front or back)
 
-`docker build -t reimbursinator .`
+Enter the directory containing `Dockerfile`, and build a docker image with a useful tag like 'reimbursinator-front'.
 
-## Starting server
+`docker build -t reimbursinator-front .`
 
-Start docker container in background.
+### Starting Container
 
-`docker run -td reimbursinator`
+Start docker container in background, forwarding port 80 to 80.
 
-## Testing
+`docker run -d -p 80:80 reimbursinator-front`
 
-To get ip of docker for testing in a browser:
-
-`docker-machine ip`
-
-Open the ip addres in a browser to access the front page.
-
-## Troubleshooting
-
-To start a bash shell inside a running container, first find the container's unique name with:
-
-`docker container ls`
-
-Then run bash inside the container.
-
-`docker exec -ti <container_instance> bash`
-
-## Stopping Server
+### Stopping Container
 
 To stop the container:
 
 `docker stop <container_instance> bash`
 
-## Cleanup/removal of Images
+### Cleanup/removal of Images
 
 Get a list of images.
 
@@ -49,3 +33,21 @@ Remove an image.
 `docker rmi <image_hex>`
 
 Some images may need `-f` to force removal.
+
+## Testing
+
+To get ip of docker for testing in a browser:
+
+`docker-machine ip`
+
+Open the ip addres in a browser to access the front page.
+
+### Troubleshooting
+
+To start a bash shell inside a running container, first find the container's unique name with:
+
+`docker container ls`
+
+Then run bash inside the container.
+
+`docker exec -ti <container_instance> bash`
