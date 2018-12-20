@@ -1,5 +1,7 @@
 Docker files are provided to test and deploy Reimbursinator front and back end services using nginx and gunicorn. Versions are based on those available on Debian stretch at the time of coding.
 
+| Tool | Version |
+|------|---------|
 | Python | 3.5 |
 | Django | 1.10.7 |
 | nginx | 1.10.3 |
