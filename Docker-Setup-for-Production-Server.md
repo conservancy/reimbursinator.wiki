@@ -1,55 +1,45 @@
-Docker images are provided to test and deploy Reimbursinator front and back end services using nginx and gunicorn.
+Docker files are provided to test and deploy Reimbursinator front and back end services using nginx and gunicorn.
 
-# Setup
+## Setup
 
-First install Docker (or Docker Toolkit) and clone the repository. Open a Docker terminal.
-
-### Building image (front or back)
-
-Enter the directory containing `Dockerfile`, and build a docker image with a useful tag like 'reimbursinator-front'.
-
-`docker build -t reimbursinator-front .`
-
-### Starting Container
-
-Start the container in background, forwarding ports, and mounting the html directory to serve content.
-
-In the case of the frontend:
-
-`docker run -d -p 80:80 reimbursinator-front`
-
-### Stopping Container
-
-To stop the container:
-
-`docker stop <container_instance> bash`
-
-### Cleanup/removal of Images
-
-Get a list of images.
-
-`docker image ls`
-
-Remove an image.
-
-`docker rmi <image_hex>`
-
-Some images may need `-f` to force removal.
-
-# Testing
-
-To get ip of docker for testing in a browser:
+First install Docker (or Docker Toolkit) and clone the repository. Open a Docker terminal and determine the ip of your docker machine.
 
 `docker-machine ip`
 
-Open the ip addres in a browser to access the front page.
+Edit the `./app/reimbursinator/settings.py` file and change the `ALLOWED_HOSTS` to match your IP. If this doesn't work, trying to view the page may display an error message with the correct IP.
 
-### Troubleshooting
+## Building Container
 
-To start a bash shell inside a running container, first find the container's unique name with:
+Enter the root directory of the project with the `docker-compose.yml` file and build the image.
 
-`docker container ls`
+`docker-compose build`
 
-Then run bash inside the container.
+## Starting Container
 
-`docker exec -ti <container_instance> bash`
+`docker-compose -d up` to start, or `docker-compose -d --build up` to rebuild then start.
+
+nginx will serve the contents of `/static` on port 8000 and gunicorn will serve django API requests on port 8001.
+
+## Testing
+
+Access the static content at `http://<machine_ip>:8000`.
+
+Access the Django API at `http://<machine_ip>:8001`.
+
+Access Django admin at `http://<machine_ip>:8000/admin`. 
+
+## Stopping Container
+
+When you are done, stop the container.
+
+`docker stop <container_instance> bash`
+
+## Rebuilding Image
+
+You can ad the `--build` parameter to a `docker-compose` command to rebuild the image if necessary.
+
+## Troubleshooting
+
+Access container logs to troubleshoot.
+
+`docker-compose logs`
