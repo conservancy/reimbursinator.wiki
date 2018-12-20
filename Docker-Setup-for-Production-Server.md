@@ -1,6 +1,6 @@
 Docker images are provided to test and deploy Reimbursinator front and back end services using nginx and gunicorn.
 
-## Setup
+# Setup
 
 First install Docker (or Docker Toolkit) and clone the repository.
 
@@ -36,7 +36,7 @@ Remove an image.
 
 Some images may need `-f` to force removal.
 
-## Testing
+# Testing
 
 To get ip of docker for testing in a browser:
 
