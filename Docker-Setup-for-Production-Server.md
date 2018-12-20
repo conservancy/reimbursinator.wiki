@@ -2,7 +2,7 @@ Docker images are provided to test and deploy Reimbursinator front and back end 
 
 # Setup
 
-First install Docker (or Docker Toolkit) and clone the repository.
+First install Docker (or Docker Toolkit) and clone the repository. Open a Docker terminal.
 
 ### Building image (front or back)
 
