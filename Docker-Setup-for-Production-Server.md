@@ -37,3 +37,15 @@ Then run bash inside the container.
 To stop the container:
 
 `docker stop <container_instance> bash`
+
+## Cleanup/removal of Images
+
+Get a list of images.
+
+`docker image ls`
+
+Remove an image.
+
+`docker rmi <image_hex>`
+
+Some images may need `-f` to force removal.
