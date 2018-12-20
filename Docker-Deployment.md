@@ -26,7 +26,7 @@ Access the static content at `http://<machine_ip>:8000`.
 
 Access the Django API at `http://<machine_ip>:8001`.
 
-Access Django admin at `http://<machine_ip>:8000/admin`. 
+Access Django admin at `http://<machine_ip>:8001/admin`.
 
 ## Stopping Container
 
