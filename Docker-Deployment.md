@@ -50,3 +50,13 @@ You can ad the `--build` parameter to a `docker-compose` command to rebuild the 
 Access container logs to troubleshoot.
 
 `docker-compose logs`
+
+## Cleanup
+
+After building many versions of an image you may have a lot of unused images taking up space. To delete these, get a list of all the images.
+
+`docker image ls`
+
+And make a list of all the untagged images' hex codes. You can them remove them in one command. For example:
+
+`docker rmi 69a10c4178b8 ee40f4e1c6c5 0b3899fd0fe9 01a3913ab51e -f`
