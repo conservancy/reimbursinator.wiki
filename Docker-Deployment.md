@@ -25,15 +25,17 @@ Enter the root directory of the project with the `docker-compose.yml` file and b
 
 `docker-compose -d up` to start, or `docker-compose -d --build up` to rebuild then start.
 
-nginx will serve the contents of `/static` on port 8000 and gunicorn will serve django API requests on port 8001.
+nginx will serve the contents of `/static` via https on port 8443 and gunicorn will serve django API requests via https on port 8444.
 
 ## Testing
 
-Access the static content at `http://<machine_ip>:8000`.
+The Docker image includes a self-signed SSL certificate for encryption. In order to view the pages you will need to create an exception the first time you access each server.
 
-Access the Django API at `http://<machine_ip>:8001`.
+Access the static content at `https://<machine_ip>:8443`.
 
-Access Django admin at `http://<machine_ip>:8001/admin`.
+Access the Django API at `https://<machine_ip>:8444`.
+
+Access Django admin at `https://<machine_ip>:8444/admin`.
 
 ## Stopping Container
 
@@ -47,9 +49,17 @@ You can ad the `--build` parameter to a `docker-compose` command to rebuild the 
 
 ## Troubleshooting
 
-Access container logs to troubleshoot.
+View container logs.
 
 `docker-compose logs`
+
+To get a bash prompt inside one of the containers, first get the hex name of the container:
+
+`docker container ls`
+
+Then run the bash command on the desired container.
+
+`docker exec -ti <hex_name> bash`
 
 ## Cleanup
 
