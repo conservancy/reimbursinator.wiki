@@ -13,7 +13,7 @@ First install Docker (or Docker Toolkit) and clone the repository. Open a Docker
 
 `docker-machine ip`
 
-Edit the `./app/reimbursinator/settings.py` file and change the `ALLOWED_HOSTS` to match your IP. If this doesn't work, trying to view the page may display an error message with the correct IP.
+Edit the `./back/reimbursinator/settings.py` file and change the `ALLOWED_HOSTS` to match your IP. If this doesn't work, trying to view the page may display an error message with the correct IP.
 
 ## Building Container
 
@@ -25,7 +25,7 @@ Enter the root directory of the project with the `docker-compose.yml` file and b
 
 `docker-compose -d up` to start, or `docker-compose -d --build up` to rebuild then start.
 
-nginx will serve the contents of `/static` via https on port 8443 and gunicorn will serve django API requests via https on port 8444.
+nginx will serve the contents of `/front/static` via https on port 8443 and gunicorn will serve django API requests via https on port 8444.
 
 ## Testing
 
