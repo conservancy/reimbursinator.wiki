@@ -23,7 +23,7 @@ Enter the root directory of the project with the `docker-compose.yml` file and b
 
 ## Starting Container
 
-`docker-compose -d up` to start, or `docker-compose -d --build up` to rebuild then start.
+`docker-compose -d up` to start.
 
 nginx will serve the contents of `/front/static` via https on port 8443 and gunicorn will serve django API requests via https on port 8444.
 
