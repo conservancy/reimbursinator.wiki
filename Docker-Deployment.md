@@ -41,7 +41,7 @@ Access Django admin at `https://<machine_ip>:8444/admin`.
 
 When you are done, stop the container.
 
-`docker stop <container_instance> bash`
+`docker-compose down`
 
 ## Rebuilding Image
 
