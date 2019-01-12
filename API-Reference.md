@@ -8,6 +8,7 @@ Method | HTTP request | Description
 [logout](accounts.logout) | DELETE /**accounts**/logout| Logs out the user
 
 ** It's not RESTful to add an HTTP request for login/logout
+https://stackoverflow.com/questions/7140074/restfully-design-login-or-register-resources
 
 ## Reports
 
