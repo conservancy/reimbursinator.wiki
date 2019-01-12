@@ -1,11 +1,11 @@
 URIs relative to http://reimbursinatorserver/api/v1
 
-## User
+## Accounts
 Method | HTTP request | Description
 -------|--------------|------------
-[create](users.create) | POST /**username**/login | Creates a new user account
-[login](users.login) | GET /**username**/users/**rid** | Logs in the user
-[logout](users.logout) | PUT /**username**/users/**rid** | Logs out the user
+[create](accounts.create) | POST /**accounts** | Creates a new user account
+[login](accounts.login) | POST /**accounts**/login| Logs in the user
+[logout](accounts.logout) | DELETE /**accounts**/logout| Logs out the user
 
 ** It's not RESTful to add an HTTP request for login/logout
 
