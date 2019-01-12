@@ -1,7 +1,11 @@
 URIs relative to http://reimbursinatorserver/api/v1
 
 ## User
-Todo: Login
+Method | HTTP request | Description
+-------|--------------|------------
+[create](users.create) | POST /**username**/login | Creates a new user account
+[login](users.login) | DELETE /**username**/users/**rid** | Logs in the user
+[logout](users.logout) | DELETE /**username**/users/**rid** | Logs in the user
 
 ## Reports
 
