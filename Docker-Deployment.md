@@ -69,10 +69,10 @@ Then run the bash command on the desired container.
 
 ## Cleanup
 
-After building many versions of an image you may have a lot of unused images taking up space. To delete these, get a list of all the images.
+After building many versions of an image you may have a lot of unused images taking up space. To see them, run:
 
 `docker image ls`
 
-And make a list of all the untagged images' hex codes. You can them remove them in one command. For example:
+You may find a lot of them are unused however. To automatically remove disconnected and unused images, etc. run:
 
-`docker rmi 69a10c4178b8 ee40f4e1c6c5 0b3899fd0fe9 01a3913ab51e -f`
+`docker system prune`
