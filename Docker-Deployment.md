@@ -7,6 +7,15 @@ Docker files are provided to test and deploy Reimbursinator front and back end s
 | nginx | 1.10.3 |
 | gunicorn | 19.6.0 |
 
+New versions:
+
+| Tool | Version |
+|------|---------|
+| Python | 3.5 |
+| Django | 2.1.4 |
+| nginx | 1.10.3 |
+| gunicorn | 19.6.0 |
+
 ## Setup
 
 First install Docker (or Docker Toolkit) and clone the repository. Open a Docker terminal and determine the ip of your docker machine.
