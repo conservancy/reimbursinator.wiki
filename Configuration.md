@@ -1,14 +1,15 @@
 ## Cross-origin Resource Sharing
 
-This project comes with Django configured to allow cross-origin resource sharing to all hosts. This is the line `CORS_ORIGIN_ALLOW_ALL = True` in `back/reimbursinator/settings.py`. Ideally, the back end should be configured to allow only the host serving the front end files. This can be done by removing the ALLOW_ALL line, and replacing it with a whilelist, such as:
+This project comes with Django configured to allow cross-origin resource sharing with certain hosts. This should be configured to reflect the host or hosts which will be serving the front end content.
+
+This is configured in `back/reimbursinator/settings.py` as follows:
 
 ```
 CORS_ORIGIN_WHITELIST = (
-    'google.com',
-    'hostname.example.com',
-    'localhost:8000',
-    '127.0.0.1:9000'
+    'localhost:8443',
+    '192.168.99.100:8443',
+    '127.0.0.1:8443',
 )
 ```
 
-Instructions available at https://github.com/ottoyiu/django-cors-headers
+Allow-all option and other settings are available at [the django-cors-headers project page](https://github.com/ottoyiu/django-cors-headers)
