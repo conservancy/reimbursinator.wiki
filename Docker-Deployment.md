@@ -1,10 +1,11 @@
 Docker files are provided to test and deploy Reimbursinator front and back end services using nginx and gunicorn. Versions of tools used in the current config are as follows.
 
-| Tool | Version |
-|------|---------|
+| Tool/Module | Version |
+|-------------|---------|
 | Python | 3.5 |
 | Django | 2.1.4 |
-| Django-cors-headers | 2.4.0 |
+| Django CORS Headers | 2.4.0 |
+| Django Rest Framework | 3.8.2 |
 | nginx | 1.10.3 |
 | gunicorn | 19.6.0 |
 
