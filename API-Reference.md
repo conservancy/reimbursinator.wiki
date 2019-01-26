@@ -14,11 +14,11 @@ https://stackoverflow.com/questions/7140074/restfully-design-login-or-register-r
 
 Method | HTTP request | Description
 -------|--------------|------------
-[create](reports.create) | POST /**username**/reports | Creates a new report
-[delete](reports.delete) | DELETE /**username**/reports/**rid** | Deletes an existing report
-[get](reports.get) | GET /**username**/reports/**rid** | Gets the specified report
-[list](reports.list) | GET /**username**/reports | Lists reports created by the user
-[update](reports.update) | PUT /**username**/reports/**rid** | Updates a report's content
+[create](reports.create) | POST /reports | Creates a new report
+[delete](reports.delete) | DELETE /reports/**rid** | Deletes an existing report
+[get](reports.get) | GET /reports/**rid** | Gets the specified report
+[list](reports.list) | GET /reports | Lists reports created by the user
+[update](reports.update) | PUT /reports/**rid** | Updates a report's content
 Todo: Submit | |
 
 ## Sections
