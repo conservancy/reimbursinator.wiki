@@ -25,4 +25,4 @@ Todo: Submit | |
 
 Method | HTTP request | Description
 -------|--------------|------------
-[update](sections.update) | PUT /**username**/reports/**rid**/sections/**sid** | Updates a section's content
+[update](sections.update) | PUT /reports/**rid**/sections/**sid** | Updates a section's content
