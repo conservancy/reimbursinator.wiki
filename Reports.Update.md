@@ -1,13 +1,12 @@
 * Requires authorization
 
-This allows a user to submit a completed report for approval.
+This allows a user to edit or submit a completed report for approval.
 
 ## Parameters
 
 Parameter name | Value | Description
 ---------------|-------|------------
-username | string | The name of the user who created the report
-rid | integer | The ID of the report to submit for approval
+rid | integer | The primary key of the report to edit or submit.
 
 ## Request Example
 
@@ -20,6 +19,20 @@ Content-Length: 26
 
 ```javascript
 {
+  "title": "My Latest Trip"
   “state": "submitted"
+}
+```
+
+## Response Example
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json
+```
+
+```javascript
+{
+  "message": "Report submitted.",
 }
 ```
