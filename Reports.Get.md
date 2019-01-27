@@ -6,13 +6,12 @@ This retrieves the specified report and all its sections.
 
 Parameter name | Value | Description
 ---------------|-------|------------
-username | string | The name of the user who created the report
-rid | integer | The ID of the report to retrieve
+rid | integer | The primary key of the report to retrieve
 
 ## Request Example
 
 ```
-GET /myusername/reports/2 HTTP/1.1
+GET /api/v1/report/2 HTTP/1.1
 Host: www.reimbursinator.com
 ```
 
