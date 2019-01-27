@@ -20,11 +20,10 @@ Method | HTTP request | Description
 [delete](reports.delete) | DELETE /api/v1/report/**rid** | Deletes an existing report
 [get](reports.get) | GET /api/v1/report/**rid** | Gets the specified report
 [list](reports.list) | GET /api/v1/reports | Lists reports created by the user
-[update](reports.update) | PUT /api/v1/report/**rid** | Updates a report's content
-Todo: Submit | |
+[update](reports.update) | PUT /api/v1/report/**rid** | Edit/submit a report
 
 ## Sections
 
 Method | HTTP request | Description
 -------|--------------|------------
-[update](sections.update) | PUT /api/v1/report/**rid**/section/**sid** | Updates a section's content
+[update](sections.update) | PUT /api/v1/report/**rid**/section/**sid** | Updates a section's data
