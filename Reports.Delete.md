@@ -17,4 +17,11 @@ DELETE /api/v1/report/12 HTTP/1.1
 
 ```
 HTTP/1.1 200 OK
+Content-Type: application/json
+```
+
+```javascript
+{
+  "message": "Report deleted.",
+}
 ```
