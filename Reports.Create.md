@@ -9,7 +9,7 @@ None
 ## Request Example
 
 ```
-POST /username/reports HTTP/1.1
+POST /api/v1/report HTTP/1.1
 Host: www.reimbursinator.com
 Content-Type: application/json
 Content-Length: 256
