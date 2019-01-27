@@ -4,14 +4,12 @@ This retrieves a list of all reports for the specified user.
 
 ## Parameters
 
-Parameter name | Value | Description
----------------|-------|------------
-username | string | The name of the user to retrieve reports for
+None
 
 ## Request Example
 
 ```
-GET /myusername/reports HTTP/1.1
+GET /api/v1/reports HTTP/1.1
 Host: www.reimbursinator.com
 ```
 
