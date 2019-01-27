@@ -4,9 +4,7 @@ This creates a new report for the user and returns it as a JSON object.
 
 ## Parameters
 
-Parameter name | Value | Description
----------------|-------|------------
-username | string | The name of the user to create a report for.
+None
 
 ## Request Example
 
