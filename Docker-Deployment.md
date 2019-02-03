@@ -6,6 +6,7 @@ Docker files are provided to test and deploy Reimbursinator front and back end s
 | Django | 2.1.4 |
 | Django CORS Headers | 2.4.0 |
 | Django Rest Framework | 3.8.2 |
+| Django Rest Authentication | 0.9.3 |
 | nginx | 1.10.3 |
 | gunicorn | 19.6.0 |
 
