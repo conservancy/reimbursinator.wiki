@@ -7,7 +7,7 @@ Method | HTTP request | Description
 -------|--------------|------------
 [create](accounts.create) | TBD | 
 [login](accounts.login) | POST /api/v1/**account**/login/| Logs in the user
-[logout](accounts.logout) | DELETE /api/v1/**account**/logout/| Logs out the user
+[logout](accounts.logout) | POST /api/v1/**account**/logout/| Logs out the user
 
 ## Reports
 
