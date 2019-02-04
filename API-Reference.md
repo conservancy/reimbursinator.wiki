@@ -5,9 +5,9 @@ URIs relative to http://reimbursinatorserver/api/v1
 ## Accounts
 Method | HTTP request | Description
 -------|--------------|------------
-[create](accounts.create) | TBD | 
-[login](accounts.login) | POST /api/v1/**account**/login/| Logs in the user
-[logout](accounts.logout) | POST /api/v1/**account**/logout/| Logs out the user
+[create](account.create) | TBD | 
+[login](account.login) | POST /api/v1/**account**/login/| Logs in the user
+[logout](account.logout) | POST /api/v1/**account**/logout/| Logs out the user
 
 ## Reports
 
