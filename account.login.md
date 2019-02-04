@@ -9,7 +9,7 @@ None
 ## Request Example
 
 ```
-POST /api/v1/report HTTP/1.1
+POST /api/v1/account/login/ HTTP/1.1
 Host: www.reimbursinator.com
 Content-Type: x-www-urlencoded
 Content-Length: 256
