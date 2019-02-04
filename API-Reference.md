@@ -6,8 +6,8 @@ URIs relative to http://reimbursinatorserver/api/v1
 Method | HTTP request | Description
 -------|--------------|------------
 [create](accounts.create) | POST /api/v1/**account** | Creates a new user account
-[login](accounts.login) | POST /api/v1/**account**/login| Logs in the user
-[logout](accounts.logout) | DELETE /api/v1/**account**/logout| Logs out the user
+[login](accounts.login) | POST /api/v1/**account**/login/| Logs in the user
+[logout](accounts.logout) | DELETE /api/v1/**account**/logout/| Logs out the user
 
 ## Reports
 
