@@ -10,6 +10,8 @@ Docker files are provided to test and deploy Reimbursinator front and back end s
 | nginx | 1.10.3 |
 | gunicorn | 19.6.0 |
 
+Please note that with the current configuration, changes to the database only persist while the container is running. Everything is reset once the container is stopped. When used in production a solution including setting up mounted volumes is probably necessary.
+
 ## Setup
 
 First install Docker (or Docker Toolkit) and clone the repository. Open a Docker terminal and determine the ip of your docker machine.
