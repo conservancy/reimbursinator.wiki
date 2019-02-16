@@ -57,10 +57,10 @@ Content-Type: application/json
             "label":"Departure date",
             "number":1,
             "field_name":"departure_date",
-        "id":131,
-        "completed":true,
-        "value":"2019-01-04",
-        "field_type":"date"
+            "id":131,
+            "completed":true,
+            "value":"2019-01-04",
+            "field_type":"date"
         },
         {
             "label":"Return date",
