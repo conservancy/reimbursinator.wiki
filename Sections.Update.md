@@ -40,21 +40,65 @@ Content-Type: application/json
 
 ```javascript
 {
-  “fields”: [
-    “international”: true,
-    “travel_date”: "2012-04-23T18:25:43.511Z",
-    “fare”: "1024.99",
-    "lowest_fare_screenshot": "somepicture.jpg"
-  ]
-  "rule_violations": [
-    {
-      "label": "Airline fare pre-approval check",
-      "rule_break_text": "Fares cannot be more than $500.",
-    },
-    {
-      "label": "Travel date check",
-      "rule_break_text": "You need administrator approval to reserve a flight whose departure date is less than 30 days away."
-    }
-  ]
+    "html_description":"<p>Enter flight details here.</p>",
+    "title":"Flight Info",
+    "completed":true,
+    "fields":[
+        {
+            "label":"Is this an international flight?",
+            "number":0,
+            "field_name":"international",
+            "id":134,
+            "completed":true,
+            "value":true,
+            "field_type":"boolean"
+        },
+        {
+            "label":"Departure date",
+            "number":1,
+            "field_name":"departure_date",
+        "id":131,
+        "completed":true,
+        "value":"2019-01-04",
+        "field_type":"date"
+        },
+        {
+            "label":"Return date",
+            "number":2,
+            "field_name":"return_date",
+            "id":135,
+            "completed":true,
+            "value":"2019-01-07",
+            "field_type":"date"
+        },
+        {
+            "label":"Fare",
+            "number":3,
+            "field_name":"fare",
+            "id":133,
+            "completed":true,
+            "value":"350.00",
+            "field_type":"decimal"
+        },
+        {
+            "label":"Transit wait",
+            "number":4,
+            "field_name":"layovers",
+            "id":132,
+            "completed":true,
+            "value":1,
+            "field_type":"integer"
+        },
+        {
+            "label":"Screenshot of fare search",
+            "number":5,
+            "field_name":"fare_search_screenshot",
+            "id":130,
+            "completed":true,
+            "value":"47683622_10155761007843414_2520540912442933248_o.jpg",
+            "field_type":"file"
+        }
+    ],
+    "id":61
 }
 ```
