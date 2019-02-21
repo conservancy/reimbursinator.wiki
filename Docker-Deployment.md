@@ -12,11 +12,11 @@ Docker files are provided to test and deploy Reimbursinator front end, back end,
 
 The following docker containers are used in the default configuration:
 
-| Location | Description | Port |
-|----------|-------------|------|
-| `front/` | Reimbursinator client html/css/js served with nginx | 8443 |
-| `back/`  | Django API backend served with gunicorn | 8444 |
-| `admin/` | Django admin html/css/js served with nginx | 8445 |
+| Name | Location | Description | Port |
+|------|----------|-------------|------|
+| `reimbursinator_front` | `front/` | Reimbursinator client html/css/js served with nginx | 8443 |
+| `reimbursinator_back` | `back/`  | Django API backend served with gunicorn | 8444 |
+| `reimbursinator_admin` | `admin/` | Django admin html/css/js served with nginx | 8445 |
 
 Please note that with the current configuration, changes to the database only persist while the back end container is running. Everything is reset once the container is stopped. When used with Docker in production a solution including setting up mounted volumes is probably necessary.
 
