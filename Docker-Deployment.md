@@ -1,4 +1,4 @@
-Docker files are provided to test and deploy Reimbursinator front and back end services using nginx and gunicorn. Versions of tools used in the current config are as follows.
+Docker files are provided to test and deploy Reimbursinator front end, back end, and admin services using nginx and gunicorn. Versions of tools used in the current config are as follows.
 
 | Tool/Module | Version |
 |-------------|---------|
@@ -10,7 +10,7 @@ Docker files are provided to test and deploy Reimbursinator front and back end s
 | nginx | 1.10.3 |
 | gunicorn | 19.6.0 |
 
-Please note that with the current configuration, changes to the database only persist while the container is running. Everything is reset once the container is stopped. When used in production a solution including setting up mounted volumes is probably necessary.
+Please note that with the current configuration, changes to the database only persist while the back end container is running. Everything is reset once the container is stopped. When used with Docker in production a solution including setting up mounted volumes is probably necessary.
 
 ## Setup
 
@@ -18,7 +18,11 @@ First install Docker (or Docker Toolkit) and clone the repository. Open a Docker
 
 `docker-machine ip`
 
-Edit the `./back/reimbursinator/settings.py` file and change the `ALLOWED_HOSTS` to match your IP. If this doesn't work, trying to view the page may display an error message with the correct IP.
+Edit the `./back/reimbursinator/settings.py` file and change the following lines to match the correct IP or domain name.
+
+- `ALLOWED_HOSTS` - This tells Django which front end addresses should be served. (port 8443 by default)
+- `CORS_WHITELIST` - This tells Django which front end addresses to provide CORS headers for. (port 8443 by default)
+- `STATIC_URL` - This tells Django where admin css/js will be served from. (port 8445 by default)
 
 ## Building Container
 
