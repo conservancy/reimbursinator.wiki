@@ -3,6 +3,7 @@ Docker files are provided to test and deploy Reimbursinator front end, back end,
 | Tool/Module | Version |
 |-------------|---------|
 | Python | 3.5 |
+| python-decouple | 3.1 |
 | Django | 2.1.4 |
 | Django CORS Headers | 2.4.0 |
 | Django Rest Framework | 3.8.2 |
