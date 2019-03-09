@@ -35,3 +35,9 @@ CORS_ORIGIN_WHITELIST = (
 ```
 
 Allow-all option and other settings are available at [the django-cors-headers project page](https://github.com/ottoyiu/django-cors-headers)
+
+## Django administration web document server
+
+The Django administration interface uses CSS and JS files served from a static folder. In this project's Docker configuration these files are served from the `admin/` container using nginx on port 8445. To configure Django to use this setup, change the following line in `back/reimbursinator/settings.py` to match the address of the server.
+
+`STATIC_URL = https://192.168.99.100:8445`
