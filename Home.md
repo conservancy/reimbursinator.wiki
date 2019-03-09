@@ -4,4 +4,3 @@ This is the home of Reimbursinator documentation resources.
 * [[Docker Deployment]]
 * [[Configuration]]
 * [[Usage]]
-* [[Local Administration]]
