@@ -32,6 +32,7 @@ Edit the `./back/reimbursinator/settings.py` file and change the following lines
 - `ALLOWED_HOSTS` - This tells Django which front end addresses should be served.
 - `CORS_ORIGIN_WHITELIST` - This tells Django which front end addresses to provide CORS headers for. (include port)
 - `STATIC_URL` - This tells Django where admin css/js will be served from. (port 8445 by default)
+- `LOGIN_URL` and `LOGIN_REDIRECT_URL` - These should point to your front page, including port if necessary. e.g. `https://192.168.99.100:8443`
 
 ## Building Container
 
